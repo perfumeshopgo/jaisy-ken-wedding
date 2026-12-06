@@ -928,7 +928,7 @@ details.transit b{font-weight:400;color:var(--ink)}
 
     <!-- 目標時間 2027-03-14 11:00（HKT）；改婚期時連 JS 內的 TARGET 一併改 -->
     <div class="count" id="count" role="timer" aria-label="距離婚禮">
-      <div class="seg"><span class="num" id="cd-d">000</span><span class="unit">天 <i>Days</i></span></div>
+      <div class="seg"><span class="num" id="cd-d">00</span><span class="unit">天 <i>Days</i></span></div>
       <div class="seg"><span class="num" id="cd-h">00</span><span class="unit">時 <i>Hrs</i></span></div>
       <div class="seg"><span class="num" id="cd-m">00</span><span class="unit">分 <i>Min</i></span></div>
       <div class="seg"><span class="num" id="cd-s">00</span><span class="unit">秒 <i>Sec</i></span></div>
@@ -1316,7 +1316,7 @@ details.transit b{font-weight:400;color:var(--ink)}
       return;
     }
     var sec = Math.floor(diff / 1000);
-    d.textContent = pad(Math.floor(sec / 86400), 3);
+    d.textContent = pad(Math.floor(sec / 86400), 2);
     h.textContent = pad(Math.floor(sec % 86400 / 3600), 2);
     m.textContent = pad(Math.floor(sec % 3600 / 60), 2);
     s.textContent = pad(sec % 60, 2);
